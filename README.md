@@ -32,43 +32,46 @@ I build practical backend applications with a focus on clear API design, secure 
 
 <div align="center">
 
-<p>
+<div align="center">
   <strong>Languages & Backend</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlalchemy" height="52" alt="Python, FastAPI, PostgreSQL, SQLAlchemy" />
-</p>
-
-<p>
-  <strong>Web, Templates & APIs</strong><br /><br />
-  <img src="https://cdn.simpleicons.org/html5/E34F26" height="48" alt="HTML5" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jinja/B41717" height="48" alt="Jinja2" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/ffffff" height="48" alt="JWT" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openapi/6BA539" height="48" alt="OpenAPI" />
-</p>
-
-<p>
-  <strong>Data & Validation</strong><br /><br />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="48" alt="PostgreSQL" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pydantic/E92063" height="48" alt="Pydantic" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/ffffff" height="48" alt="JWT authentication" />
-</p>
-
-<p>
-  <strong>Tools & Workflow</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,linux" height="52" alt="Git, GitHub, Postman, VS Code, Linux" />
-</p>
-
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs" height="52" alt="Python, FastAPI, Node.js" />
 </div>
 
-## 🚀 Featured Projects
+<br />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+  <strong>Frontend & Web</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,jinja" height="52" alt="HTML, CSS, JavaScript, Jinja2" />
+</div>
+
+<br />
+
+<div align="center">
+  <strong>Databases & Authentication</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis" height="52" alt="PostgreSQL, MySQL, SQLite, Redis" />
+  <br /><br />
+  <img src="https://cdn.simpleicons.org/jsonwebtokens/ffffff" height="44" alt="JWT" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="44" alt="Postman" />
+</div>
+
+<br />
+
+<div align="center">
+  <strong>Python Tools</strong><br /><br />
+  <img src="https://cdn.simpleicons.org/sqlalchemy/D71F00" height="44" alt="SQLAlchemy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pydantic/E92063" height="44" alt="Pydantic" />
+</div>
+
+<br />
+
+<div align="center">
+  <strong>Tools & Workflow</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,bash" height="52" alt="Git, GitHub, Docker, VS Code, Linux, Bash" />
+</div>
+
+</div>
 
 ### 📚 Academic Management System
 
@@ -99,6 +102,8 @@ A backend service for social media functionality with structured APIs, user auth
 
 </div>
 
+
+
 ## 📊 GitHub Overview
 
 <div align="center">
@@ -106,9 +111,13 @@ A backend service for social media functionality with structured APIs, user auth
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harshithpaidakula&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=06b6d4&text_color=e2e8f0&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshithpaidakula&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Top languages" />
 
-<br />
+<br /><br />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshithpaidakula&hide_border=true&background=0f172a&ring=06b6d4&fire=f97316&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub streak" />
+<img src="https://github-profile-trophy.vercel.app/?username=Harshithpaidakula&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshithpaidakula&bg_color=0f172a&color=e2e8f0&line=06b6d4&point=38bdf8&area=true&hide_border=true" width="95%" alt="GitHub activity graph" />
 
 </div>
 
