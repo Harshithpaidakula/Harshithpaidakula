@@ -112,6 +112,20 @@ A placement portal that uses Gemini to extract opportunity details from notices,
 
 
 
+## 🧩 LeetCode Activity
+
+<div align="center">
+
+<a href="https://leetcode.com/u/harshithpaidakula/">
+  <img src="https://leetcode-calander-svg.vercel.app/harshithpaidakula" width="694" alt="LeetCode submission activity heatmap for Harshith Paidakula" />
+</a>
+
+<br />
+
+<a href="https://leetcode.com/u/harshithpaidakula/">View my LeetCode profile</a>
+
+</div>
+
 ## 📊 GitHub Overview
 
 <div align="center">
