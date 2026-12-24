@@ -9,6 +9,7 @@
 <p>
   <a href="https://www.linkedin.com/in/harshith-paidakula-030991332/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=Harshithpaidakula&style=flat-square&color=06b6d4&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://leetcode.com/u/harshithpaidakula/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
 </p>
 
 </div>
